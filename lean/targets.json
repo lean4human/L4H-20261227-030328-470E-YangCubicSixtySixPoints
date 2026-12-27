@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470E-YangCubicSixtySixPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1",
+      "source": {
+        "revision": "8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+        "path": "README.md",
+        "sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, fourth entry, sixty-six points in the first comment.",
+        "prior_credit": "Zhining Yang added this minimum in revision fourteen of OEIS A393931."
+      },
+      "reading": {
+        "en": {
+          "statement": "The least positive coefficient giving exactly $66$ points exists and is $a(66)=550624$.",
+          "title": "The least coefficient giving sixty-six integral points",
+          "value": "Certify both the complete count of sixty-six points and the absence of an earlier positive coefficient with that count."
+        },
+        "zh": {
+          "statement": "使 $P_k$ 恰有 $66$ 个点的最小正系数存在，且 $a(66)=550624$。",
+          "title": "恰有六十六个整点时的最小系数",
+          "value": "核验指定系数恰有六十六个点，同时核实没有更小的正系数达到这一点数。"
+        }
+      }
+    }
+  }
 }
