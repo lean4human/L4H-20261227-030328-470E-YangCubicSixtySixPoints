@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "integer solutions",
+      "id": "pairs",
+      "lean_fragment": "∃ S : Finset (ℤ × ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "count",
+      "lean_fragment": "S.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "complete",
+      "lean_fragment": "∀ x y : ℤ, (x, y) ∈ S ↔",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y >= 0",
+      "id": "ordinate",
+      "lean_fragment": "0 ≤ y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y^2 = x^3 - k*x + 1",
+      "id": "equation",
+      "lean_fragment": "y ^ 2 = x ^ 3 - (k : ℤ) * x + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integer k",
+      "id": "positive",
+      "lean_fragment": "0 < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has exactly n integer solutions",
+      "id": "attained",
+      "lean_fragment": "yangExactCount k n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "least positive integer k",
+      "id": "minimum",
+      "lean_fragment": "∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(66)=550624",
+      "id": "exact",
+      "lean_fragment": "yangFirstCount 66 550624",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+  "reading": {
+    "en": {
+      "contribution": "Certify both the complete count of sixty-six points and the absence of an earlier positive coefficient with that count.",
+      "credit": "Zhining Yang added this minimum in revision fourteen of OEIS A393931.",
+      "motivation": "Sixty-six is the largest point count singled out in this edition. Even a long list of points for one coefficient would leave minimality to check.",
+      "statement": "The least positive coefficient giving exactly $66$ points exists and is $a(66)=550624$.",
+      "title": "The least coefficient giving sixty-six integral points"
+    },
+    "zh": {
+      "contribution": "核验指定系数恰有六十六个点，同时核实没有更小的正系数达到这一点数。",
+      "credit": "Zhining Yang 在 OEIS A393931 的第十四版补入了这个最小值。",
+      "motivation": "六十六是这一版单独列出的最大点数。即使已经找到了很多点，仍要检查这个系数是否最小。",
+      "statement": "使 $P_k$ 恰有 $66$ 个点的最小正系数存在，且 $a(66)=550624$。",
+      "title": "恰有六十六个整点时的最小系数"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-030328-470E-YangCubicSixtySixPoints",
+  "review_scope": {
+    "boundary_cases": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+    "correspondence": {
+      "conclusion": "The minimum at count sixty-six is 550624.",
+      "correspondence": "The first parameter of the minimum relation is the number of points and the second is the positive coefficient. The finite set must coincide with the full solution set. Its cardinality fixes the count. All smaller positive coefficients must fail this same equality.",
+      "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+      "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+      "reviewer": "site-review-QWlEfTGgnJRB7yqLjTl2rGEZeQ70I2WxEEqzt13IviY",
+      "scope": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+      "source_statement": "The least positive coefficient giving exactly $66$ points exists and is $a(66)=550624$."
+    },
+    "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+    "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+    "nonvacuity": "The coefficient is a specified positive integer. The pair with coordinates zero and one belongs to its point set. The target requires the stated cardinality without assuming it.",
+    "preparer": "site-publication-8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+    "reviewer": "site-review-QWlEfTGgnJRB7yqLjTl2rGEZeQ70I2WxEEqzt13IviY",
+    "source_sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
+    "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhining Yang"
+    ],
+    "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, fourth entry, sixty-six points in the first comment.",
+    "path": "README.md",
+    "prior_credit": "Zhining Yang added this minimum in revision fourteen of OEIS A393931.",
+    "revision": "8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+    "sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c"
+  },
+  "source_digest": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
+  "sources": {
+    "README.md": {
+      "sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Int.Basic\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef yangExactCount (k n : ℕ) : Prop :=\n  ∃ S : Finset (ℤ × ℤ), S.card = n ∧\n    ∀ x y : ℤ, (x, y) ∈ S ↔ 0 ≤ y ∧ y ^ 2 = x ^ 3 - (k : ℤ) * x + 1\n\ndef yangFirstCount (n k : ℕ) : Prop :=\n  0 < k ∧ yangExactCount k n ∧\n    ∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n\n\ndef wishpool_target_prop : Prop :=\n  yangFirstCount 66 550624\n",
+    "state": "preparing",
+    "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1"
+  },
+  "target_id": "proposition"
+}
