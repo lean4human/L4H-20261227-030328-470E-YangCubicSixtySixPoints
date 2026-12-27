@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1",
-      "source": {
-        "revision": "8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
-        "path": "README.md",
-        "sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
-        "authors": [
-          "Zhining Yang"
-        ],
-        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, fourth entry, sixty-six points in the first comment.",
-        "prior_credit": "Zhining Yang added this minimum in revision fourteen of OEIS A393931."
-      },
       "reading": {
         "en": {
           "statement": "The least positive coefficient giving exactly $66$ points exists and is $a(66)=550624$.",
@@ -35,7 +23,43 @@
           "title": "恰有六十六个整点时的最小系数",
           "value": "核验指定系数恰有六十六个点，同时核实没有更小的正系数达到这一点数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+        "correspondence": {
+          "conclusion": "The minimum at count sixty-six is 550624.",
+          "correspondence": "The first parameter of the minimum relation is the number of points and the second is the positive coefficient. The finite set must coincide with the full solution set. Its cardinality fixes the count. All smaller positive coefficients must fail this same equality.",
+          "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+          "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+          "reviewer": "site-review-QWlEfTGgnJRB7yqLjTl2rGEZeQ70I2WxEEqzt13IviY",
+          "scope": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+          "source_statement": "The least positive coefficient giving exactly $66$ points exists and is $a(66)=550624$."
+        },
+        "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+        "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+        "evidence": {
+          "audit_sha256": "5b04bb750309182374ab6d9bc0b9ae600ca5bb7a1872cbffe3e80c674d0c68b7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "926a2ffae7973a9fa0104beecc5733bd7d462a2dbf6457bb26ef98e312ef8ac7"
+        },
+        "nonvacuity": "The coefficient is a specified positive integer. The pair with coordinates zero and one belongs to its point set. The target requires the stated cardinality without assuming it.",
+        "preparer": "site-publication-8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+        "reviewer": "site-review-QWlEfTGgnJRB7yqLjTl2rGEZeQ70I2WxEEqzt13IviY",
+        "source_sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
+        "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1"
+      },
+      "source": {
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, fourth entry, sixty-six points in the first comment.",
+        "path": "README.md",
+        "prior_credit": "Zhining Yang added this minimum in revision fourteen of OEIS A393931.",
+        "revision": "8df0cd2fb927da71e9a0945bf687df6e4fbc3da3",
+        "sha256": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c"
+      },
+      "state": "ready",
+      "target_digest": "95152a021c85ab70cabdec53aeccfb1523f2bf581fc7943b81d1a76cc51d5fd1"
     }
   }
 }
