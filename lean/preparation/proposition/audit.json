@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "clause": "pairs",
+      "conclusion": "The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "clause": "count",
+      "conclusion": "The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "clause": "complete",
+      "conclusion": "The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "clause": "ordinate",
+      "conclusion": "The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "clause": "equation",
+      "conclusion": "The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "clause": "positive",
+      "conclusion": "The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "clause": "attained",
+      "conclusion": "The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The chosen coefficient is required to have a finite set of exactly the prescribed number of admissible points. A least-coefficient assertion includes this existence obligation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "clause": "minimum",
+      "conclusion": "All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. All positive coefficients below the candidate are excluded for this same exact count. A smaller coefficient with more points can still satisfy the exclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "clause": "exact",
+      "conclusion": "The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "926a2ffae7973a9fa0104beecc5733bd7d462a2dbf6457bb26ef98e312ef8ac7",
+  "repository": "lean4human/L4H-20261227-030328-470E-YangCubicSixtySixPoints",
+  "reviewer_operation": "site-review-QWlEfTGgnJRB7yqLjTl2rGEZeQ70I2WxEEqzt13IviY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked every supplied clause, the bilingual point and coefficient statements, the exact frozen Lean, the original position and the cutoffs. The source reports the counts and the conjecture independently. The last equality in line six gives least coefficient 550624 for sixty-six points. The bounded scan found fifty-eight points. The target quantifies over all integer coordinates and separately excludes every smaller positive coefficient with this exact total.",
+  "source_digest": "f70697cd8b619f8b918b7a60bf7d7e3c3ac71098d1a0b02472711640eef4566c",
+  "target_id": "proposition"
+}
